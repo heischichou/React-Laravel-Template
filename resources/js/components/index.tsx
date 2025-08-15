@@ -1,0 +1,44 @@
+import React, { useState } from "react";
+import { Button } from "@/components/ui/button";
+
+export default function Welcome() {
+	const [count, setCount] = useState(0);
+
+	return (
+		<div className="text-center selection:bg-green-900">
+			<header className="flex min-h-screen flex-col items-center justify-center bg-[#282c34] text-white">
+				<p className="bg-gradient-to-r from-emerald-300 to-sky-300 bg-clip-text text-5xl font-black text-transparent selection:bg-transparent">
+					Vite + React + Typescript + Tailwindcss
+				</p>
+				<p className="mt-3">
+					<Button onClick={() => setCount((count) => count + 1)}>
+						Count is: {count}
+					</Button>
+				</p>
+				<p>
+					Edit <code className="text-[#8d96a7]">App.tsx</code> and save to test
+					HMR updates.
+				</p>
+				<p className="mt-3 flex gap-3 text-center text-[#8d96a7]">
+					<a
+						className="text-[#61dafb] transition-all hover:text-blue-400"
+						href="https://reactjs.org"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Learn React
+					</a>
+					{" | "}
+					<a
+						className="text-[#61dafb] transition-all hover:text-blue-400"
+						href="https://vitejs.dev/guide/features.html"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						Vite Docs
+					</a>
+				</p>
+			</header>
+		</div>
+	);
+}
